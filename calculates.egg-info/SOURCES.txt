@@ -1,0 +1,15 @@
+LICENSE
+README.md
+README_PLS.md
+pyproject.toml
+setup.py
+calculates/__init__.py
+calculates/add.py
+calculates/devide.py
+calculates/auto_update.py
+calculates/multi.py
+calculates/subtract.py
+calculates.egg-info/PKG-INFO
+calculates.egg-info/SOURCES.txt
+calculates.egg-info/dependency_links.txt
+calculates.egg-info/top_level.txt
