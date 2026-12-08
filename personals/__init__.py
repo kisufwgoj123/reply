@@ -6,11 +6,11 @@ from .subtract import subtract
 
 _UPGRADE_EXPORTS = {"upgrade", "MultiError"}
 _EXPONENT_EXPORTS = {
-    "compute_auto_update",
-    "auto_update",
+    "compute_selfcheck",
+    "selfcheck",
     "ExponentTerm",
     "read_power_series",
-    "sync_auto_update",
+    "sync_selfcheck",
     "read_coeff_map",
     "ExponentError",
 }
@@ -24,18 +24,18 @@ __all__ = [
     "download",
     "upload",
     "DownloadError",
-    "compute_auto_update",
+    "compute_selfcheck",
     "ExponentTerm",
     "read_power_series",
-    "sync_auto_update",
+    "sync_selfcheck",
     "read_coeff_map",
     "ExponentError",
 ]
 
 def __getattr__(name: str) -> Any:
-    if name == "auto_update":
-        module = import_module(".auto_update", __name__)
-        value = getattr(module, name)
+    if name == "selfcheck":
+        module = import_module(".selfcheck", __name__)
+        value = getattr(module, "auto_update")
         globals()[name] = value
         return value
     if name in _UPGRADE_EXPORTS:
@@ -49,7 +49,7 @@ def __getattr__(name: str) -> Any:
         globals()[name] = value
         return value
     if name in _EXPONENT_EXPORTS:
-        module = import_module(".auto_update", __name__)
+        module = import_module(".selfcheck", __name__)
         value = getattr(module, name)
         globals()[name] = value
         return value

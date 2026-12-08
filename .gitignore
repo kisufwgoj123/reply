@@ -4,6 +4,7 @@ dist/
 build/
 *.egg-info/
 reply.py
+!reply.py
 multiple.py
 release.py
 abc.py
@@ -13,8 +14,10 @@ change.py
 manage_pth.py
 MANIFEST.in
 upgrade.py
-auto_update.py
+!personals/upgrade.py
 test_multi.py
 upgrade_s.py
 change_name.py
 reply_test.py
+en_cm.py
+en.py
